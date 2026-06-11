@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+langchain-core
+chromadb
+sentence-transformers
+pymupdf
+pypdf
+scikit-learn
+python-dotenv
